@@ -1,7 +1,7 @@
 # MedSecure — Segmented Enterprise & Healthcare SOC Home Lab
 
 **Platform:** Microsoft Hyper-V · pfSense CE 2.8.1 · Ubuntu 24.04.5 LTS management workstation · planned Windows infrastructure · SOC tooling  
-**Progress:** Phase 1 firewall installation verified; Phase 2 network segmentation in progress: all five interface assignments verified; all internal gateway addresses verified; MED-UBUNTU-01 installation and desktop boot verified; management access and policy validation pending.
+**Progress:** Phase 2 in progress: MED-UBUNTU-02 hostname, CORP address/route, gateway, internet ICMP, DNS through pfSense and administrative access verified. Backup download reported complete; firewall policies and isolation/recovery tests pending.
 
 ## Mission
 Build a realistic, isolated enterprise and simulated clinical security environment to demonstrate network architecture, segmentation, identity management, endpoint monitoring, SIEM analysis, detection engineering, incident response, vulnerability management and recovery. No real patient data or production assets are used.
@@ -15,13 +15,13 @@ Build a realistic, isolated enterprise and simulated clinical security environme
 ## Current architecture
 | Zone | Hyper-V switch | pfSense NIC | Address / status |
 |---|---|---|---|
-| WAN | Default Switch | hn0 | DHCP; latest observed 172.28.254.188/20 |
+| WAN | Default Switch | hn0 | DHCP; latest observed 172.23.0.40 |
 | CORP | MED-CORP-SW | hn4 | 10.10.10.1/24 — configured |
 | SOC | MED-SOC-SW | hn3 | 10.10.20.1/24 — configured |
 | CLINICAL | MED-CLINICAL-SW | hn1 | 10.10.30.1/24 — configured |
 | ATTACK | MED-ATTACK-SW | hn2 | 10.10.40.1/24 — configured |
 
-The internal switches are Hyper-V **Private** switches. The host does not automatically have access to them. The CORP management VM, renamed from CORP-WS01 to **MED-UBUNTU-01**, now runs **Ubuntu Desktop 24.04.5 LTS** on MED-CORP-SW. Installation, ISO detachment, login and desktop boot are screenshot-verified; guest hostname, IP configuration and pfSense web access are not yet verified.
+The internal switches are Hyper-V **Private** switches. The active CORP management VM is **MED-UBUNTU-02**, guest hostname **med-ubuntu-02**, address **10.10.10.103/24**, gateway and DNS **10.10.10.1**. It replaces the inaccessible MED-UBUNTU-01; historical evidence is retained. Gateway/internet ICMP, DNS and pfSense administrative access are verified. HTTPS and segmentation enforcement remain unverified.
 
 ## Completed and verified
 - Assessed GHOST host (Intel N95, 4 cores, ~32 GB RAM, NVMe storage).
@@ -46,10 +46,12 @@ The internal switches are Hyper-V **Private** switches. The host does not automa
 - [Ubuntu endpoint deployment journal](docs/10-ubuntu-endpoint-deployment.md)
 
 ## Next milestone
-Verify Ubuntu guest hostname and IP address (`hostnamectl`, `ip -br a`, `ip route`), then test pfSense management connectivity, configure least-privilege firewall policies and preserve a known-good backup.
+Inspect existing LAN firewall rules, then implement and validate least-privilege inter-zone and egress policies. Preserve the private backup off-VM and validate restore separately.
+
+[December rebuild, network validation and 18 new screenshots](docs/11-ubuntu-rebuild-and-network-validation.md).
 
 ## Evidence and publication policy
-**30 sanitized Phase 1 screenshots are published**, organized into host baseline, Hyper-V networking, pfSense installation and boot verification. **26 Phase 2 screenshots are published**: 17 firewall and VM setup screenshots in the [Phase 2 journal](docs/08-phase-02-network-segmentation.md), plus nine installation and boot screenshots in the [Ubuntu deployment journal](docs/10-ubuntu-endpoint-deployment.md). Browse the [evidence register](docs/04-evidence-register.md#published-screenshot-inventory). Remove emails, account names, device IDs, secrets, tokens, personal paths and unrelated private information before committing images. Never publish ISO files, VHDX disks, credentials or clinical information.
+**30 sanitized Phase 1 screenshots are published**, organized into host baseline, Hyper-V networking, pfSense installation and boot verification. **44 Phase 2 screenshots are published**: 17 firewall and VM setup screenshots in the [Phase 2 journal](docs/08-phase-02-network-segmentation.md), plus nine installation and boot screenshots in the [Ubuntu deployment journal](docs/10-ubuntu-endpoint-deployment.md). Browse the [evidence register](docs/04-evidence-register.md#published-screenshot-inventory). Remove emails, account names, device IDs, secrets, tokens, personal paths and unrelated private information before committing images. Never publish ISO files, VHDX disks, credentials or clinical information.
 
 **Maintainer:** Ayobami Odulaja
 
@@ -57,4 +59,4 @@ Verify Ubuntu guest hostname and IP address (`hostnamectl`, `ip -br a`, `ip rout
 
 ![pfSense CE 2.8.1 initial boot with private identifiers redacted](evidence/phase-01/04-boot-verification/30-pfsense-initial-boot-verification.png)
 
-The console verifies installation and initial WAN/CORP addressing. Later segmentation, client connectivity and SOC tooling remain roadmap milestones.
+The console verifies installation and initial WAN/CORP addressing. Current CORP baseline connectivity is verified in the rebuild journal; segmentation enforcement and SOC tooling remain pending.
