@@ -55,3 +55,17 @@ bf2493279147fefaaeb283c4899baa90d4457502b0ad2d57fbdc2482c7853376  evidence/phase
 5be882b6330adb4bc8dc74ffb57dafaa5ed1168e9578fccbb29532ac112c6426  evidence/phase-02/05-rebuild-and-connectivity/42-gateway-and-internet.png
 48445be3c01e3c2f4e5dea10892b42e794fcf09c27e1b6eb1cb6a4b6d9a5803e  evidence/phase-02/05-rebuild-and-connectivity/43-dns-query.png
 c10b753897b94d4208d64ffe4e16970d38b2807f40d89c258f3a75e8f68b6034  evidence/phase-02/05-rebuild-and-connectivity/44-dns-server.png
+7f4fb4d2219972f0d67a05fb7a6fa4cdbbad7de4865ed3aa57b3972a79f78942  evidence/phase-02/06-firewall-policy/45-wan-baseline.png
+8f19a1681e7f980a1d28d595a75cdd4ea924e3e1ed2942706a02329519734597  evidence/phase-02/06-firewall-policy/46-lan-baseline.png
+386a8177b6d183fe058032d50fecfb1ede9d8845e1f718099e20ef64cc38d492  evidence/phase-02/06-firewall-policy/47-soc-baseline.png
+45dd090d5d31263554e55599b146f7cdd58715309b2f46d47a7d50c5db42b8ac  evidence/phase-02/06-firewall-policy/48-clinical-baseline.png
+06e0dc86aa395d44e294ab5efae304b95cc0aee66a5c09842f061ae3d46907e2  evidence/phase-02/06-firewall-policy/49-attack-baseline.png
+cd86b53de1bcd9aac64a7a9729658a55a0449e8d48664a24b3e4e5b8b9455d74  evidence/phase-02/06-firewall-policy/50-floating-baseline.png
+5bd5aaac4df94789b24bfa4fdbc1928f5e65aaa17e68dba84ae56295fa6b1bec  evidence/phase-02/06-firewall-policy/51-alias-networks.png
+3dccefa49e028b53d7e24f5cd608c7cb2b44f8a2feb655dc83420cadbab0392c  evidence/phase-02/06-firewall-policy/52-alias-saved-pending-apply.png
+84fe5b7d9860e3084c8106eec628d2fcbafe9046462c59ffce1690551171aef9  evidence/phase-02/06-firewall-policy/53-block-rule-options.png
+72a470427e44ce10d646209c0c2d9408d7a49db5490f9cf2ac60cc5b7a75951b  evidence/phase-02/06-firewall-policy/54-block-rule-destination.png
+c1e0f43e70e51e4ee796f65c65e634f92c463295cba9e44d453d01bf305db684  evidence/phase-02/06-firewall-policy/55-block-rule-applied.png
+9d352e9d5c4879e463ef3376e850d22ca28e8a0243b14d390fc9bbc0e588b079  evidence/phase-02/06-firewall-policy/56-soc-address-ping-denied.png
+6c211576546b7b13f30e6f1f88362659bdb098b5324c2b72a88596f401f43423  evidence/phase-02/06-firewall-policy/57-matching-firewall-log.png
+d300d7ec6880b785a5202651526d629c2495611ba0a0b54d3e921883cb08cff5  evidence/phase-02/06-firewall-policy/58-internet-ping-preserved.png

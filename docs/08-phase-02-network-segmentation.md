@@ -1,5 +1,12 @@
 # Phase 2 — Network Segmentation
 
+## Firewall policy checkpoint — December 6, 2026
+
+I reviewed WAN, LAN, OPT1, OPT2, OPT3 and Floating rules; created the network alias **MED_OTHER_ZONE**; and applied a logged IPv4 block on LAN above the default allow rule. Four ICMP probes from **10.10.10.103** to pfSense's SOC address **10.10.20.1** received no replies, and four matching firewall-log entries attribute the drops to the custom rule. A subsequent external ICMP test to **1.1.1.1** returned 4/4 replies with 0% loss.
+
+This verifies one blocked flow to a firewall-owned address and preserved external IPv4 ICMP. It does not yet establish endpoint-to-endpoint isolation, CLINICAL/ATTACK blocking, TCP/UDP enforcement, post-change DNS/HTTPS behaviour, IPv6 isolation or a complete least-privilege egress policy. See the [firewall policy journal and screenshots](12-firewall-policy-and-validation.md).
+
+
 ## Current milestone — December 6, 2026
 
 The active management VM is **MED-UBUNTU-02**, with Linux hostname **med-ubuntu-02**, replacing MED-UBUNTU-01 after loss of its login password. The original VM was retained and renamed MED-UBUNTU-01-OLD according to the operator. Historical October screenshots remain unchanged.
