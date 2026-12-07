@@ -78,3 +78,28 @@ Nine additional screenshots are published under `evidence/phase-02/04-ubuntu-dep
 | P2-26 | [MED-UBUNTU-01 Ubuntu desktop](../evidence/phase-02/04-ubuntu-deployment/26-med-ubuntu-01-desktop.png) |
 
 Images were visually reviewed and exported as RGB PNGs without original metadata. No passwords are visible; the account-options screenshot contains empty fields. Network selection is an installer state, not proof of connectivity. Guest hostname, IP, routing and pfSense access remain pending.
+
+## December 6 rebuild and network validation — P2-27–P2-44
+
+18 additional screenshots; 44 Phase 2 and 30 Phase 1 images in total. October images describe the original VM. Current evidence is embedded in the [rebuild journal](11-ubuntu-rebuild-and-network-validation.md).
+
+| ID | Evidence |
+|---|---|
+| P2-27 | [Install Ubuntu selected](../evidence/phase-02/05-rebuild-and-connectivity/27-install-selection.png) |
+| P2-28 | [Default applications selected](../evidence/phase-02/05-rebuild-and-connectivity/28-default-applications.png) |
+| P2-29 | [Optional drivers and codecs unchecked](../evidence/phase-02/05-rebuild-and-connectivity/29-optional-software.png) |
+| P2-30 | [Automatic disk installation selected](../evidence/phase-02/05-rebuild-and-connectivity/30-disk-installation.png) |
+| P2-31 | [Account options before entering credentials](../evidence/phase-02/05-rebuild-and-connectivity/31-account-options.png) |
+| P2-32 | [Installation in progress; not completion evidence](../evidence/phase-02/05-rebuild-and-connectivity/32-installation-progress.png) |
+| P2-33 | [Installer shutdown SQUASHFS and virtual DVD read errors](../evidence/phase-02/05-rebuild-and-connectivity/33-installer-shutdown-error.png) |
+| P2-34 | [MED-UBUNTU-02 desktop](../evidence/phase-02/05-rebuild-and-connectivity/34-med-ubuntu-02-desktop.png) |
+| P2-35 | [Guest hostname med-ubuntu-02 verified](../evidence/phase-02/05-rebuild-and-connectivity/35-guest-hostname.png) |
+| P2-36 | [CORP IPv4 address and DHCP default route](../evidence/phase-02/05-rebuild-and-connectivity/36-ip-and-route.png) |
+| P2-37 | [pfSense login page reachable](../evidence/phase-02/05-rebuild-and-connectivity/37-pfsense-login.png) |
+| P2-38 | [pfSense local user manager](../evidence/phase-02/05-rebuild-and-connectivity/38-user-manager.png) |
+| P2-39 | [Five pfSense interfaces UP and IPv4 addresses](../evidence/phase-02/05-rebuild-and-connectivity/39-interfaces-up.png) |
+| P2-40 | [Backup configuration options](../evidence/phase-02/05-rebuild-and-connectivity/40-backup-options.png) |
+| P2-41 | [Backup page before encryption selection](../evidence/phase-02/05-rebuild-and-connectivity/41-backup-download-page.png) |
+| P2-42 | [Gateway and internet ICMP tests passed](../evidence/phase-02/05-rebuild-and-connectivity/42-gateway-and-internet.png) |
+| P2-43 | [ubuntu.com DNS resolution succeeded](../evidence/phase-02/05-rebuild-and-connectivity/43-dns-query.png) |
+| P2-44 | [DNS server 10.10.10.1 verified](../evidence/phase-02/05-rebuild-and-connectivity/44-dns-server.png) |

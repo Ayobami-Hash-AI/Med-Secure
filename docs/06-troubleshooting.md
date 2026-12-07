@@ -13,3 +13,9 @@
 
 ## Documentation summary
 I retained symptoms, observed outcomes and unresolved checks so the troubleshooting record can support a reproducible rebuild without overstating corrective actions.
+
+## December 6 — Replacement Ubuntu and installer shutdown errors
+
+The original Ubuntu password was unavailable; MED-UBUNTU-02 replaced the inaccessible guest while the original was retained (operator report). An intermediate attempt reached PXE with network ahead of DVD and no hard disk visible in the shown firmware list. Instructions covered fresh disk attachment, ISO selection and DVD boot priority; final replacement settings require separate evidence.
+
+The installer later displayed sr0/SQUASHFS read failures during requested restart. This concerns live installation media and does not alone prove installed-disk corruption. Instructions were to stop the stuck live session, detach the ISO and boot the installed disk. The subsequent desktop and network checks succeeded. Media checksum and replacement DVD state remain unverified. See [screenshots](11-ubuntu-rebuild-and-network-validation.md).

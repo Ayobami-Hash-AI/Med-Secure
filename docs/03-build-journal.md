@@ -164,3 +164,7 @@ S22 records installer defaults, not the final CORP DHCP configuration. The earli
 
 ## Project documentation summary
 I assessed my host, built four private Hyper-V switches, provisioned FW01 with five adapters, assigned deterministic lab MAC addresses, and installed pfSense CE 2.8.1. I recorded the installer-media failure and preserved sanitized evidence of the successful boot. I distinguished observed results from remaining segmentation, DHCP, connectivity, and recovery checks.
+
+## December 6 continuation
+
+I rebuilt the management guest as MED-UBUNTU-02 and verified baseline CORP networking and pfSense access. See the [rebuild and validation journal](11-ubuntu-rebuild-and-network-validation.md) for results, screenshots and verification limits.
