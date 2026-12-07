@@ -103,3 +103,24 @@ Images were visually reviewed and exported as RGB PNGs without original metadata
 | P2-42 | [Gateway and internet ICMP tests passed](../evidence/phase-02/05-rebuild-and-connectivity/42-gateway-and-internet.png) |
 | P2-43 | [ubuntu.com DNS resolution succeeded](../evidence/phase-02/05-rebuild-and-connectivity/43-dns-query.png) |
 | P2-44 | [DNS server 10.10.10.1 verified](../evidence/phase-02/05-rebuild-and-connectivity/44-dns-server.png) |
+
+## Firewall review and initial policy validation — P2-45–P2-58
+
+14 screenshots; total **58 Phase 2** and **30 Phase 1** screenshots. See the [policy journal](12-firewall-policy-and-validation.md) for interpretation and limits.
+
+| ID | Evidence |
+|---|---|
+| P2-45 | [WAN baseline: automatic private/bogon blocks, no custom pass rules](../evidence/phase-02/06-firewall-policy/45-wan-baseline.png) |
+| P2-46 | [LAN baseline: anti-lockout and default IPv4/IPv6 allow rules](../evidence/phase-02/06-firewall-policy/46-lan-baseline.png) |
+| P2-47 | [SOC OPT1: no interface rules](../evidence/phase-02/06-firewall-policy/47-soc-baseline.png) |
+| P2-48 | [CLINICAL OPT2: no interface rules](../evidence/phase-02/06-firewall-policy/48-clinical-baseline.png) |
+| P2-49 | [ATTACK OPT3: no interface rules](../evidence/phase-02/06-firewall-policy/49-attack-baseline.png) |
+| P2-50 | [No floating rules](../evidence/phase-02/06-firewall-policy/50-floating-baseline.png) |
+| P2-51 | [MED_OTHER_ZONE network membership entered](../evidence/phase-02/06-firewall-policy/51-alias-networks.png) |
+| P2-52 | [Alias saved with Apply Changes pending](../evidence/phase-02/06-firewall-policy/52-alias-saved-pending-apply.png) |
+| P2-53 | [Block action, LAN interface, IPv4 family and Any protocol](../evidence/phase-02/06-firewall-policy/53-block-rule-options.png) |
+| P2-54 | [Alias destination and logging configured](../evidence/phase-02/06-firewall-policy/54-block-rule-destination.png) |
+| P2-55 | [Applied LAN block rule above default allow rule](../evidence/phase-02/06-firewall-policy/55-block-rule-applied.png) |
+| P2-56 | [Four ICMP probes to pfSense SOC address received no replies](../evidence/phase-02/06-firewall-policy/56-soc-address-ping-denied.png) |
+| P2-57 | [Matching ICMP blocks attributed to the custom rule](../evidence/phase-02/06-firewall-policy/57-matching-firewall-log.png) |
+| P2-58 | [External IPv4 ICMP still succeeds after rule application](../evidence/phase-02/06-firewall-policy/58-internet-ping-preserved.png) |
