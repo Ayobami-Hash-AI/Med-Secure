@@ -69,3 +69,8 @@ c1e0f43e70e51e4ee796f65c65e634f92c463295cba9e44d453d01bf305db684  evidence/phase
 9d352e9d5c4879e463ef3376e850d22ca28e8a0243b14d390fc9bbc0e588b079  evidence/phase-02/06-firewall-policy/56-soc-address-ping-denied.png
 6c211576546b7b13f30e6f1f88362659bdb098b5324c2b72a88596f401f43423  evidence/phase-02/06-firewall-policy/57-matching-firewall-log.png
 d300d7ec6880b785a5202651526d629c2495611ba0a0b54d3e921883cb08cff5  evidence/phase-02/06-firewall-policy/58-internet-ping-preserved.png
+255efa72341dfe1a03602c9e46d8bdf2d70bf8bdba289cb1504957ea9c368fa1  evidence/phase-02/06-firewall-policy/59-clinical-attack-ping.png
+994a240a8e645565170d4d702a6b36e174ba23b3ec7af5bc9afcaa1c5470ce92  evidence/phase-02/06-firewall-policy/60-clinical-block-log.png
+6a2c230c4a8a3b7647617cc19e8518870e833adaf700739a362baf510158bc52  evidence/phase-02/06-firewall-policy/61-attack-block-log.png
+f36f8ef1017aba2803e454d767ba29108e97ce2a151020e82376f17bc0664e45  evidence/phase-02/06-firewall-policy/62-corp-gateway-retest.png
+3843b3a09e15476480bf45c83693c9e0818f79ee496a0f5deb4f87189ea4b5f5  evidence/phase-02/06-firewall-policy/63-dns-cache-bypass-retest.png

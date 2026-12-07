@@ -1,11 +1,12 @@
 # Phase 2 — Network Segmentation
 
-## Firewall policy checkpoint — December 6, 2026
+## Current stopping point — December 7, 2026
 
-I reviewed WAN, LAN, OPT1, OPT2, OPT3 and Floating rules; created the network alias **MED_OTHER_ZONE**; and applied a logged IPv4 block on LAN above the default allow rule. Four ICMP probes from **10.10.10.103** to pfSense's SOC address **10.10.20.1** received no replies, and four matching firewall-log entries attribute the drops to the custom rule. A subsequent external ICMP test to **1.1.1.1** returned 4/4 replies with 0% loss.
+**Phase 2 remains in progress.** The logged LAN IPv4 block from CORP to `MED_OTHER_ZONE` is applied above the default allow. ICMP probes from MED-UBUNTU-02 (`10.10.10.103`) to pfSense's SOC (`10.10.20.1`), CLINICAL (`10.10.30.1`) and ATTACK (`10.10.40.1`) addresses each received no replies. Matching custom-rule logs confirm all three drops. CORP gateway and external IPv4 ICMP remain reachable, and a post-change `ubuntu.com` DNS query succeeded with Ubuntu's local cache bypassed.
 
-This verifies one blocked flow to a firewall-owned address and preserved external IPv4 ICMP. It does not yet establish endpoint-to-endpoint isolation, CLINICAL/ATTACK blocking, TCP/UDP enforcement, post-change DNS/HTTPS behaviour, IPv6 isolation or a complete least-privilege egress policy. See the [firewall policy journal and screenshots](12-firewall-policy-and-validation.md).
+**Resume here:** open `https://ubuntu.com` in Ubuntu Firefox and capture the loaded page. This web-access test was requested but not completed before stopping. Next, validate real inter-zone endpoint/service flows, review IPv6 and remaining broad egress, and preserve an updated private backup. The current evidence does not establish host-to-host isolation, general TCP/UDP enforcement, IPv6 isolation, HTTPS administration or recovery.
 
+[Implementation details and screenshots](12-firewall-policy-and-validation.md).
 
 ## Current milestone — December 6, 2026
 
