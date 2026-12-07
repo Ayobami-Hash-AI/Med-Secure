@@ -124,3 +124,15 @@ Images were visually reviewed and exported as RGB PNGs without original metadata
 | P2-56 | [Four ICMP probes to pfSense SOC address received no replies](../evidence/phase-02/06-firewall-policy/56-soc-address-ping-denied.png) |
 | P2-57 | [Matching ICMP blocks attributed to the custom rule](../evidence/phase-02/06-firewall-policy/57-matching-firewall-log.png) |
 | P2-58 | [External IPv4 ICMP still succeeds after rule application](../evidence/phase-02/06-firewall-policy/58-internet-ping-preserved.png) |
+
+## December 7 regression checks — P2-59–P2-63
+
+Five additional screenshots; totals: **63 Phase 2**, **30 Phase 1**, **93 overall**. The [policy journal](12-firewall-policy-and-validation.md#december-7-continuation--destination-and-service-regression-checks) explains the results and limits.
+
+| ID | Evidence |
+|---|---|
+| P2-59 | [CLINICAL and ATTACK firewall-address pings: four probes each, no replies](../evidence/phase-02/06-firewall-policy/59-clinical-attack-ping.png) |
+| P2-60 | [Four CLINICAL ICMP blocks matched to custom rule](../evidence/phase-02/06-firewall-policy/60-clinical-block-log.png) |
+| P2-61 | [Four ATTACK ICMP blocks matched to custom rule](../evidence/phase-02/06-firewall-policy/61-attack-block-log.png) |
+| P2-62 | [CORP gateway remains reachable: four replies, zero loss](../evidence/phase-02/06-firewall-policy/62-corp-gateway-retest.png) |
+| P2-63 | [Post-change ubuntu.com lookup succeeds with local cache bypassed](../evidence/phase-02/06-firewall-policy/63-dns-cache-bypass-retest.png) |
